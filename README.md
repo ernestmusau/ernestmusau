@@ -1,16 +1,35 @@
-## Hi there 👋
+👋 Hi, I'm Ernest Musau
 
-<!--
-**ernestmusau/ernestmusau** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile — a space where I share my journey through code, creativity, and constant learning. I'm a developer, designer, and strategist passionate about building impactful tech solutions.
 
-Here are some ideas to get you started:
+💡 About Me
+- 🎓 Tech-savvy creative with a strong interest in software development, UI/UX design, and digital strategy.
+- 🧠 I enjoy solving problems, optimizing systems, and learning new frameworks/tools.
+- 🎯 Currently exploring full-stack development and data analytics.
+- 🌍 Based in Kenya, building projects with global impact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+🛠️ Tech Stack
+
+Languages:  
+JavaScript Python HTML CSS
+
+Frameworks & Tools:  
+React Node.js Express MongoDB Figma Git Linux
+
+Others:  
+Firebase Postman REST APIs Markdown VS Code
+
+📈 GitHub Stats
+
+![Ernest's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ernestmusau&show_icons=true&theme=tokyonight)
+
+
+🔗 Let’s Connect
+
+- 🔗 [Portfolio](https://ernestmusau.github.io)
+- 💼 [LinkedIn](ernestmusau)
+- 🐦 [Twitter](YEeccentric)
+- 📧 Email: ernestmusau187@gmail.com
+
+“Code is the closest thing we have to magic.” ✨
